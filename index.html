@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robiul - Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- AOS (Animate On Scroll) Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="#">Robiul</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+  <!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="code-bg"></div>
+    <div class="container">
+        <div class="hero-content">
+            <!-- ছবির অংশ (নতুন) -->
+            <div class="hero-image" data-aos="fade-down">
+                <img src="images/robi.jpg" alt="Robiul" class="hero-img">
+                <div class="hero-img-border"></div>
+            </div>
+            
+            <h1 class="glitch-text">Hi, I'm Robiul</h1>
+            <p>I'm <span class="typed-text"></span><span class="cursor">&nbsp;</span></p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn">Hire Me</a>
+                <a href="#portfolio" class="btn btn-outline">View Work</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About Me</h2>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <h3>Who am I?</h3>
+                    <p>I'm a passionate web developer from Bangladesh. I love creating beautiful and functional websites that make a difference. With a focus on user experience and modern design, I bring ideas to life on the web.</p>
+                    <p>Since starting my journey in 2020, I've worked with 50+ clients and delivered 100+ successful projects. I believe in clean code, creative design, and building lasting relationships with my clients.</p>
+                    
+                    <!-- Skills Progress Bar -->
+                    <div class="skills">
+                        <h3>My Skills</h3>
+                        <div class="skill-item">
+                            <span>HTML5 & CSS3</span>
+                            <div class="progress-bar">
+                                <div class="progress" data-progress="95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>JavaScript</span>
+                            <div class="progress-bar">
+                                <div class="progress" data-progress="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>React</span>
+                            <div class="progress-bar">
+                                <div class="progress" data-progress="75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats" data-aos="fade-left">
+                    <div class="stat counter-item">
+                        <h3 class="counter" data-target="100">0</h3>
+                        <p>Projects Done</p>
+                    </div>
+                    <div class="stat counter-item">
+                        <h3 class="counter" data-target="50">0</h3>
+                        <p>Happy Clients</p>
+                    </div>
+                    <div class="stat counter-item">
+                        <h3 class="counter" data-target="5">0</h3>
+                        <p>Years Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">My Services</h2>
+            <div class="services-grid">
+                <div class="service-card" data-aos="flip-left" data-aos-delay="100">
+                    <i class="fas fa-code"></i>
+                    <h3>Web Development</h3>
+                    <p>Modern, fast websites built with HTML5, CSS3, and JavaScript</p>
+                </div>
+                <div class="service-card" data-aos="flip-left" data-aos-delay="200">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Responsive Design</h3>
+                    <p>Perfect look on mobile, tablet, and desktop devices</p>
+                </div>
+                <div class="service-card" data-aos="flip-left" data-aos-delay="300">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>Web Design</h3>
+                    <p>Beautiful, user-friendly designs that capture attention</p>
+                </div>
+                <div class="service-card" data-aos="flip-left" data-aos-delay="400">
+                    <i class="fas fa-search"></i>
+                    <h3>SEO Optimization</h3>
+                    <p>Help your website rank higher on Google</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+<!-- Portfolio Section -->
+<!-- Portfolio Section -->
+<section id="portfolio" class="portfolio">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">My Projects</h2>
+        <div class="portfolio-filter" data-aos="fade-up">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="design">Design</button>
+            <button class="filter-btn" data-filter="app">App</button>
+        </div>
+        <div class="portfolio-grid">
+            
+            <!-- Project 1 -->
+            <div class="portfolio-item" data-category="web" data-aos="zoom-in">
+                <img src="https://via.placeholder.com/400x300" alt="E-commerce Site">
+                <div class="portfolio-overlay">
+                    <h3>🛒 E-commerce Site</h3>
+                    <p>Full Stack Web Development</p>
+                    <a href="#" class="btn-small"><i class="fas fa-link"></i></a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="portfolio-item" data-category="web" data-aos="zoom-in" data-aos-delay="100">
+                <img src="https://via.placeholder.com/400x300" alt="Portfolio Website">
+                <div class="portfolio-overlay">
+                    <h3>📁 Portfolio Website</h3>
+                    <p>Responsive Web Design</p>
+                    <a href="#" class="btn-small"><i class="fas fa-link"></i></a>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="portfolio-item" data-category="app" data-aos="zoom-in" data-aos-delay="200">
+                <img src="https://via.placeholder.com/400x300" alt="Weather App">
+                <div class="portfolio-overlay">
+                    <h3>⛅ Weather App</h3>
+                    <p>JavaScript API Project</p>
+                    <a href="#" class="btn-small"><i class="fas fa-link"></i></a>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="portfolio-item" data-category="design" data-aos="zoom-in" data-aos-delay="300">
+                <img src="https://via.placeholder.com/400x300" alt="Food Delivery">
+                <div class="portfolio-overlay">
+                    <h3>🍔 Food Delivery UI</h3>
+                    <p>UI/UX Design</p>
+                    <a href="#" class="btn-small"><i class="fas fa-link"></i></a>
+                </div>
+            </div>
+
+            <!-- Project 5 - নতুন যোগ করলাম -->
+            <div class="portfolio-item" data-category="web" data-aos="zoom-in" data-aos-delay="400">
+                <img src="https://via.placeholder.com/400x300" alt="Blog Platform">
+                <div class="portfolio-overlay">
+                    <h3>📝 Blog Platform</h3>
+                    <p>CMS Web Development</p>
+                    <a href="#" class="btn-small"><i class="fas fa-link"></i></a>
+                </div>
+            </div>
+
+            <!-- Project 6 - নতুন যোগ করলাম -->
+            <div class="portfolio-item" data-category="app" data-aos="zoom-in" data-aos-delay="500">
+                <img src="https://via.placeholder.com/400x300" alt="Chat App">
+                <div class="portfolio-overlay">
+                    <h3>💬 Real-time Chat App</h3>
+                    <p>Firebase + React</p>
+                    <a href="#" class="btn-small"><i class="fas fa-link"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">What Clients Say</h2>
+            <div class="testimonial-slider" data-aos="fade-up">
+                <div class="testimonial-slide active">
+                    <i class="fas fa-quote-left"></i>
+                    <p>Robiul is an amazing developer! He created a beautiful website for my business and I couldn't be happier.</p>
+                    <h4>John Doe</h4>
+                    <span>CEO, Company Inc.</span>
+                </div>
+                <div class="testimonial-slide">
+                    <i class="fas fa-quote-left"></i>
+                    <p>Great work! Very professional and delivered the project on time. Highly recommended.</p>
+                    <h4>Jane Smith</h4>
+                    <span>Marketing Director</span>
+                </div>
+                <div class="testimonial-slide">
+                    <i class="fas fa-quote-left"></i>
+                    <p>Excellent communication skills and technical expertise. Will work with him again!</p>
+                    <h4>Mike Johnson</h4>
+                    <span>Startup Founder</span>
+                </div>
+                <div class="slider-dots">
+                    <span class="dot active" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Contact Me</h2>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Dhaka, Bangladesh</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+880 1540 508440</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>robiulbepary34@gmail.com</p>
+                    </div>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d233667.8223924372!2d90.2792377274735!3d23.780887456211758!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b8b087026b81%3A0x8fa563bbff5908!2sDhaka!5e0!3m2!1sen!2sbd!4v1620000000000!5m2!1sen!2sbd" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" data-aos="fade-left">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                        <small class="error-message"></small>
+                    </div>
+                    <button type="submit" class="btn" id="submitBtn">Send Message</button>
+                    <div id="formStatus" class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Robiul. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+            </div>
+            <button id="backToTop" class="back-to-top">
+                <i class="fas fa-arrow-up"></i>
+            </button>
+        </div>
+    </footer>
+    
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
